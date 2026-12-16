@@ -1,0 +1,77 @@
+# Python environments and generated files
+/venv/
+**/__pycache__/
+/.pytest_cache/
+*.py[cod]
+
+# Frontend dependencies and build output
+/frontend/node_modules/
+/frontend/dist/
+
+# Runtime data and uploaded resumes
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+/backend/uploads/
+/sample_resumes/
+
+# Local logs, environment secrets, and editor files
+*.log
+*.local
+.env
+.env.*
+!.env.example
+/frontend/.env
+/frontend/.env.*
+!/frontend/.env.example
+.vscode/
+.idea/
+.DS_Store
+
+# Private/generated academic deliverables and working documents
+/final_presentation/
+/report_assets/
+/*.docx
+/*.pptx
+/*.pdf
+/*.png
+/*.jpg
+/*.jpeg
+/*.bak
+/~$*
+/review2_dump.txt
+/template_dump.txt
+/template_full_text.txt
+/*.md
+!/README.md
+!/DEPLOYMENT_GUIDE.md
+/*.py
+/real_papers.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local data
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+*.log
+
+# macOS
+.DS_Store
+__MACOSX/
