@@ -216,3 +216,10 @@ Key production environment variables:
 - **Backend (`backend/`)**: `CORS_ORIGINS` (your deployed frontend domain), `DATABASE_URL` (PostgreSQL connection string for persistent storage), `CLEANUP_UPLOADS=true`.
 
 See **[DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md)** for full platform comparisons, cost/memory notes, and step-by-step hosting dashboard instructions.
+
+
+##
+cd ~/Desktop/UST_Interview/ai_resume_screening-main
+git add README.md
+git commit -m "Add local execution instructions for macOS"
+git push origin main
